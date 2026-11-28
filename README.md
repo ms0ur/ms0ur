@@ -53,23 +53,6 @@ I build clean, responsive, and performant web apps.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="32" alt="VS Code" />
 </div>
 
----
-
-### Featured project
-<div align="left">
-  <a href="https://github.com/HeliCraft-MC/Vesper">
-    <img
-      src="https://github-readme-stats.vercel.app/api/pin/?username=HeliCraft-MC&repo=Vesper&theme=dracula&hide_border=false"
-      alt="Vesper repo card"
-    />
-  </a>
-
-  <p><strong>Vesper</strong> — frontend for HeliCraft Minecraft server web app. Live: <a href="https://helicraft.ru">helicraft.ru</a> / <a href="https://beta.helicraft.ru">beta.helicraft.ru</a></p>
-  <ul>
-    <li>SPA/SSR, UI components, API integration, basic auth flows</li>
-    <li>Stack: Vue / Nuxt, TypeScript, Tailwind, Node.js</li>
-  </ul>
-</div>
 
 
 ---
